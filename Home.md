@@ -17,5 +17,4 @@ Welcome to the MatterOverdrive: Refitted wiki!
 
 ### GroovyScript
 
-GroovyScript documentation lives in the `docs/groovy-script/` folder of the
-source repository and is published alongside the mod's VitePress site.
+GroovyScript is also supported and documentation can be found on the [CleanroomMC Website](https://cleanroommc.com/groovy-script/mods/matteroverdrive/).
