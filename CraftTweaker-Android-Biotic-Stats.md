@@ -49,6 +49,12 @@ Stats are identified by their **unlocalized name** (a plain string). See the
 |---|---|---|
 | `android.unregister(statName)` | `String` statName | Removes the stat from the registry. The slot will be greyed out in the Android Station. Dependants that required this stat as a prerequisite will still be visible but cannot be unlocked. If you want to remove a full chain, unregister each stat individually. |
 
+### Listing Stats
+
+| Command | Description |
+|---|---|
+| `/android list` | Prints all registered biotic stat names to the in-game chat. |
+
 ---
 
 ## Examples
